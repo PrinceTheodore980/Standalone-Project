@@ -1,0 +1,81 @@
+# filename: ai_ml_course_prospectus.txt
+About AI & ML Knowledge Base
+This program is designed to provide students with strong foundations in Artificial Intelligence and Machine Learning. 
+It combines theory, practical coding, and real-world applications. 
+The goal is to prepare learners for internships, research, and industry roles in AI.
+
+---
+
+Vision & Mission
+Vision:
+To empower students with industry-ready AI/ML knowledge that is accessible, practical, and future-oriented.
+
+Mission:
+* Deliver AI education to students from both technical and non-technical backgrounds
+* Provide hands-on exposure to real-world datasets, tools, and frameworks
+* Build AI applications that solve meaningful problems
+* Prepare students for global opportunities in AI/ML
+
+---
+
+Program Overview
+We proudly offer one comprehensive program that covers the essentials of Artificial Intelligence and Machine Learning.
+It is flexible, certification-backed, and designed to fit academic schedules.
+
+Program Name: AI & Machine Learning Foundations
+Duration: 40 hours (can be conducted Online / Offline / Hybrid)
+Eligibility: UG/PG students from Computer Science, Engineering, Data Science, or related fields
+
+---
+
+Curriculum Breakdown
+
+Module 1: Introduction to AI
+* Definition and Scope of AI
+* Applications: Chatbots, Autonomous Cars, Healthcare AI
+* Subfields: Machine Learning, NLP, Robotics, Computer Vision
+
+Module 2: Machine Learning Basics
+* Supervised, Unsupervised, and Reinforcement Learning
+* Key concepts: Features, Labels, Training vs Testing, Overfitting
+* Algorithms: Linear Regression, Decision Trees, Clustering
+
+Module 3: Deep Learning & Neural Networks
+* Neurons and Layers
+* Activation Functions (ReLU, Sigmoid, Tanh)
+* Gradient Descent and Backpropagation
+* Applications: Speech recognition, Image classification
+
+Module 4: Convolutional Neural Networks (CNN)
+* Convolution and Pooling Layers
+* Feature extraction from images
+* Applications: Facial Recognition, Object Detection, Medical Imaging
+
+Module 5: Natural Language Processing (NLP)
+* Tokenization, Lemmatization, Stemming
+* Word Embeddings (Word2Vec, GloVe)
+* Transformer Models (BERT, GPT, Gemini)
+* Applications: Translation, Summarization, Sentiment Analysis
+
+Module 6: Programming with Python
+* Python Basics: variables, lists, functions, loops
+* Data Analysis with Pandas and NumPy
+* Data Visualization with Matplotlib
+* Mini Project: Linear Regression with scikit-learn
+
+---
+
+Sample Python Code
+
+Example: Linear Regression
+```python
+from sklearn.linear_model import LinearRegression
+
+X = [[1], [2], [3], [4], [5]]
+y = [2, 4, 6, 8, 10]
+
+model = LinearRegression()
+model.fit(X, y)
+
+print("Prediction for 6:", model.predict([[6]]))
+President of india is Prince 
